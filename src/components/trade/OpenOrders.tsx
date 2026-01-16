@@ -67,7 +67,7 @@ const OpenOrders = ({ openOrders }: { openOrders: OpenOrderItem[] }) => {
                     : "bg-red-900/80 text-red-400"
                 }`}
               >
-                {data.dir.toUpperCase()}
+                {data.dir}
               </span>
             </td>
             <td

@@ -2,7 +2,8 @@ import { useState, useMemo, useEffect, useRef } from "react";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import { ChevronDown, TrendingUp, TrendingDown } from "lucide-react";
-import Positions, { PositionItem } from "@/components/trade/Positions";
+import { PositionItem } from "@/components/trade/types";
+import Positions from "@/components/trade/Positions";
 import OpenOrders, { OpenOrderItem } from "@/components/trade/OpenOrders";
 import TradeHistory, {
   TradeHistoryItem,
@@ -30,7 +31,7 @@ import {
 const Trade = () => {
   const [activeOrdersTab, setActiveOrdersTab] = useState("positions");
   const [activeOrderType, setActiveOrderType] = useState("market");
-  const [isShort, setIsShort] = useState(true);
+  const [isShort, setIsShort] = useState(false);
   const [filterType, setFilterType] = useState("All");
   const assetPrice = useAtomValue(assetPriceAtom);
 
@@ -41,7 +42,7 @@ const Trade = () => {
   // Mock data for positions
   const positions: PositionItem[] = [
     {
-      side: "long",
+      side: "Long",
       amount: 0.1,
       leverage: 3,
       positionValue: 430.22,
@@ -55,7 +56,7 @@ const Trade = () => {
       funding: -8.05,
     },
     {
-      side: "short",
+      side: "Short",
       amount: 0.07,
       leverage: 5,
       positionValue: 301.15,

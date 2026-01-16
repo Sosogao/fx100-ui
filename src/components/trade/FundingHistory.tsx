@@ -57,7 +57,7 @@ const FundingHistory = ({
                     : "bg-red-900/80 text-red-400"
                 }`}
               >
-                {data.side.toUpperCase()}
+                {data.side}
               </span>
             </td>
             <td

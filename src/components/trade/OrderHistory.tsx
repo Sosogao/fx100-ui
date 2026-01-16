@@ -87,7 +87,7 @@ const OrderHistory = ({
                     : "bg-red-900/60 text-red-400"
                 }`}
               >
-                {data.status.toUpperCase()}
+                {data.status}
               </span>
             </td>
           </tr>
