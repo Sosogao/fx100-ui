@@ -475,7 +475,7 @@ const Trade = () => {
             </div>
 
             {/* Buy/Sell Toggle */}
-            <div className="grid grid-cols-2 gap-2">
+            <div className="grid grid-cols-2 gap-2 pb-1.5">
               <button
                 onClick={() => setIsShort(false)}
                 className={`py-1 rounded text-[11px] font-semibold transition-all ${
