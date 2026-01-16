@@ -6,11 +6,9 @@ import TPSL from "@/components/trade/TPSL";
 import { ChevronDown } from "lucide-react";
 
 const Limit = ({
-  isOrderActive,
   handleOrderToggle,
   isShort,
 }: {
-  isOrderActive: boolean;
   handleOrderToggle: () => void;
   isShort: boolean;
 }) => {
@@ -84,7 +82,7 @@ const Limit = ({
         <button
           onClick={handleOrderToggle}
           className={`w-full py-2.5 rounded text-[11px] font-medium transition-colors ${
-            isOrderActive
+            isShort
               ? "bg-background text-white border border-red-500 hover:bg-red-500/10"
               : "bg-background text-white border border-[#8dfac5] hover:bg-[#8dfac5]/10"
           }`}

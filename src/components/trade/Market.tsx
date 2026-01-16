@@ -6,11 +6,9 @@ import TPSL from "@/components/trade/TPSL";
 import { ChevronDown } from "lucide-react";
 
 const Market = ({
-  isOrderActive,
   handleOrderToggle,
   isShort,
 }: {
-  isOrderActive: boolean;
   handleOrderToggle: () => void;
   isShort: boolean;
 }) => {

@@ -514,20 +514,12 @@ const Trade = () => {
 
             {/* Market Order Content */}
             {activeOrderType === "market" && (
-              <Market
-                isOrderActive={isOrderActive}
-                isShort={isShort}
-                handleOrderToggle={handleOrderToggle}
-              />
+              <Market isShort={isShort} handleOrderToggle={handleOrderToggle} />
             )}
 
             {/* Limit Order Content */}
             {activeOrderType === "limit" && (
-              <Limit
-                isOrderActive={isOrderActive}
-                isShort={isShort}
-                handleOrderToggle={handleOrderToggle}
-              />
+              <Limit isShort={isShort} handleOrderToggle={handleOrderToggle} />
             )}
 
             {/* Liquidation Protection Countdown */}
