@@ -437,9 +437,9 @@ const Header = ({ hideNav = false }: { hideNav?: boolean }) => {
               Portfolio
             </Link>
             <Link 
-              to="/earn2" 
+              to="/earn" 
               className={`flex-shrink-0 py-1.5 px-0.5 sm:px-2 text-center text-[8px] sm:text-[10px] transition-all whitespace-nowrap touch-manipulation font-medium tracking-tight ${
-                location.pathname === "/earn2" 
+                location.pathname === "/earn" 
                   ? "bg-background text-foreground border border-border-prominent" 
                   : "text-muted-foreground hover:bg-muted hover:text-foreground"
               }`}

@@ -32,6 +32,9 @@ export const FXWalletConnectDialog = ({ open, onOpenChange }: FXWalletConnectDia
   const [riskWarningOpen, setRiskWarningOpen] = useState(false);
 
   const handleWalletClick = () => {
+    window.localStorage.setItem("fx_mock_wallet_address", "0x8E31F4A4D2b8E4fA90a4eE4Dcb0A19f2De2A1b21");
+    window.localStorage.setItem("fx_mock_has_position", "1");
+    window.dispatchEvent(new Event("fx-wallet-session-updated"));
     onOpenChange(false);
     setRiskWarningOpen(true);
   };
